@@ -8,10 +8,12 @@ import lombok.NoArgsConstructor;
 @Getter
 @NoArgsConstructor
 public class MemberRequest {
-    @NotBlank
+    @NotBlank(message = "이름을 작성해주세요.")
     private String name;
-    @NotNull
+
+    @NotNull(message = "나이를 작성해주세요.")
     private Integer age;
-    @NotBlank
+
+    @NotBlank(message = "MBTI를 작성해주세요.")
     private String mbti;
 }
