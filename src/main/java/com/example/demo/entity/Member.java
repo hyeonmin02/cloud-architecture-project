@@ -19,12 +19,20 @@ public class Member {
     @Column(nullable = false)
     private int age;
 
+    @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private String mbti;
+    private Mbti mbti;
 
-    public Member (String name, int age, String mbti) {
+    @Column(unique = true, length = 500)
+    private String profileImageKey;
+
+    public Member (String name, int age, Mbti mbti) {
         this.name = name;
         this.age = age;
         this.mbti = mbti;
+    }
+
+    public void updateProfileImageKey(String profileImageKey) {
+        this.profileImageKey = profileImageKey;
     }
 }

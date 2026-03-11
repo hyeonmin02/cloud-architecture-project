@@ -5,6 +5,12 @@ spring:
     aws:
       region:
         static: ap-northeast-2
+      s3:
+        bucket: cloudarchitecture-hyeonmin-files
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
 
 management:
   endpoints:
