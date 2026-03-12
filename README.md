@@ -35,6 +35,9 @@
 
 ### 🔗 [/actuator/info URL](http://3.36.113.200:8080/actuator/info)
 
+<img width="418" height="166" alt="image" src="https://github.com/user-attachments/assets/55d6357a-865a-40c0-8179-4c1176dd1f2e" />
+
+
 ---
 
 ## 🖼️ LV 3 - 프로필 사진 기능 추가와 권한 관리
